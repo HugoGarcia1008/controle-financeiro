@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.financeiro.controlefinanceiro.controller.MainController"
+            prefWidth="900" prefHeight="600">
+
+    <top>
+        <VBox style="-fx-background-color: #2c3e50; -fx-padding: 16;">
+            <Label text="Controle Financeiro"
+                   style="-fx-text-fill: white; -fx-font-size: 22; -fx-font-weight: bold;"/>
+            <Label text="Saldo atual:"
+                   style="-fx-text-fill: #bdc3c7; -fx-font-size: 13;"/>
+            <Label fx:id="labelSaldo"
+                   style="-fx-text-fill: #2ecc71; -fx-font-size: 28; -fx-font-weight: bold;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <Label text="Em construção..." style="-fx-font-size: 16;" BorderPane.alignment="CENTER"/>
+    </center>
+
+</BorderPane>
